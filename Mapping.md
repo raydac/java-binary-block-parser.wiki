@@ -9,20 +9,20 @@ By default JBBP parser parses binary data to its structure representation and it
   struct.mapTo(classToMap.class);
 ```
 You can map parsed data to an instance of a class, or provide just a class and its instance will be created automatically by some hack methods, in Oracle JDK for instance it will be created without a constructor call and in Android with a constructor call but by slower way< so that keep it in your mind if you work with the mechanism. To provide a prepared instance of a class is fastest way in the case. Mapper checks fields of the class for [@Bin] annotation which can contain some extra information to help figure out the mapped field in parsed data, the annotation can be defined for whole class and will be used by default for each class field. Transient fields will be removed from processing, so that you can use the keyword to exclude a field from mapping process. By default the mapper takes the field name and the field type and finds in the parsed structure fields for the name and the type which can be mapped to the field, such behaviour can be changed by redefinition attributes in [@Bin] annotation for the field. By default the mapper does such mapping of field type:
- - byte map to parsed byte field
- - char map to parsed ushort field
- - short map to parsed short field
- - boolean map to parsed bool field
- - int and float map to parsed int field
- - long and double map to parsed long field
- - a non-primitive by default it will be mapped to a structure, for String you can make direct definition of mapped field, it allows BIT_ARRAY, BYTE_ARRAY, UBYTE_ARRAY, SHORT_ARRAY and USHORT_ARRAY.
- - byte[] map to byte[]
- - char[] map to ushort[]
- - short[] map to short[]
- - boolean[] map to bool[]
- - int[] and float[] map to int[]
- - long[] and double[] map to long[]
- - a non-primitive[] will be mapped to structure array and each structure will be mapped to field of each array item 
+ - **byte** map to parsed byte field
+ - **char** map to parsed ushort field
+ - **short** map to parsed short field
+ - **boolean** map to parsed bool field
+ - **int** and **float** map to parsed int field
+ - **long** and **double** map to parsed long field
+ - **a non-primitive by default** it will be mapped to a structure, for String you can make direct definition of mapped field, it allows BIT_ARRAY, BYTE_ARRAY, UBYTE_ARRAY, SHORT_ARRAY and USHORT_ARRAY.
+ - **byte[]** map to byte[]
+ - **char[]** map to ushort[]
+ - **short[]** map to short[]
+ - **boolean[]** map to bool[]
+ - **int[]** and **float[]** map to int[]
+ - **long[]** and **double[]** map to long[]
+ - **a non-primitive[]** will be mapped to structure array and each structure will be mapped to field of each array item 
 
 #Examples
 Mapping with String
