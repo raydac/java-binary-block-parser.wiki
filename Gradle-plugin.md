@@ -1,7 +1,7 @@
 Since 1.3.0 it is possible to use special Gradle plugin to convert JBBP scripts into source files. The Example `build.gradle` script for a java project
 ```gradle
 plugins {
-  id "com.igormaznitsa.gradle.jbbp" version "1.3.0"
+  id "com.igormaznitsa.gradle.jbbp" version "2.0.5"
 }
 apply plugin: 'java'
 
