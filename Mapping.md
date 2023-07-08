@@ -1,7 +1,8 @@
-#Introduction
+# Introduction
 
 Mapping is a strong mechanism embedded into JBBP to map parsed structures to a class to make access to the parsed data much easier.
-#Details
+
+# Details
 
 By default JBBP parser parses binary data to its structure representation and it is possible to get access to the data by their names, paths or even types if the types are unique in parsed data but such way is too verbose, thus the mapping mechanism was developed and it can be called by .mapTo() method of a parsed strcuture
 ```Java
@@ -24,7 +25,8 @@ You can map parsed data to an instance of a class, or provide just a class and i
  - **long[]** and **double[]** map to long[]
  - **a non-primitive[]** will be mapped to structure array and each structure will be mapped to field of each array item 
 
-#Examples
+# Examples
+
 Mapping with String
 ```Java
     class Parsed {
