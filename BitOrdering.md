@@ -1,4 +1,4 @@
-#Parsing
+# Parsing
 
 There are [two bit ordering mode](http://en.wikipedia.org/wiki/Bit_numbering)
  - **LSB0** - the least significant bit is the bit 0, it is the default Java mode and JBBP uses the mode by default
@@ -8,7 +8,8 @@ JBBP allows both the mode but it should be defined once before operations over p
 ```Java
 JBBPParser.prepare("byte;", JBBPBitOrder.MSB0);
 ```
-#Packing
+# Packing
+
 For pack operations you can send the value through a BeginBin() command of the DSL:
 ```Java
 JBBPOut.BeginBin(JBBPBitOrder.MSB0).Int(512).End().toByteArray();
